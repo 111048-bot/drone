@@ -1,0 +1,6 @@
+{
+  "name": "F9A 無人機足球 3D 訓練場",
+  "description": "專業 FIDA/FAI Class 40 無人機足球 3D FPV 練習模擬器，具備模式二操控、無刷馬達與電調物理、五檔變速、堵轉保護、電池壓降與 AI 守門員實戰。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
